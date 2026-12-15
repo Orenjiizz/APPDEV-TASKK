@@ -10,16 +10,16 @@
 
 | Member  | Role                                          | Assigned Tasks / Features                        | Branch Name(s)                                   | Target Date          |
 | :------ | :-------------------------------------------- | :----------------------------------------------- | :----------------------------------------------- | :------------------- |
-| Angeles | Main Lead / Repo Maintainer & DevOps          | Repo setup, branch protection, Issues & board,   | `feature/docker-setup`,                          | Next Lab Schedule    |
+| Angeles, Aaron  | Main Lead / Repo Maintainer & DevOps          | Repo setup, branch protection, Issues & board,   | `feature/docker-setup`,                          | Next Lab Schedule    |
 |         |                                               | Docker config, Dashboard (`src/index.php`),      | `feature/dashboard`                              |                      |
 |         |                                               | and `README.md`                                  |                                                  |                      |
-| Jomar   | Database Engineer & Categories Developer      | DB schema & seed (`database/init.sql`),          | `feature/database-setup`,                        | Next Lab Schedule    |
+| Aquino, Jomar   | Database Engineer & Categories Developer      | DB schema & seed (`database/init.sql`),          | `feature/database-setup`,                        | Next Lab Schedule    |
 |         |                                               | PDO config (`src/config/db.php`), and            | `feature/manage-categories`                      |                      |
 |         |                                               | Categories CRUD (`src/categories/index.php`)     |                                                  |                      |
-| Justine | Backend Developer (Add & Search/Filter)       | Add book form (`src/books/add.php`),             | `feature/add-book`,                              | Next Lab Schedule    |
+| Aquino, Justine | Backend Developer (Add & Search/Filter)       | Add book form (`src/books/add.php`),             | `feature/add-book`,                              | Next Lab Schedule    |
 |         |                                               | Book list, title/author search & category        | `feature/list-search-books`                      |                      |
 |         |                                               | filter (`src/books/list.php`)                    |                                                  |                      |
-| Regie   | Backend & UI Developer (Edit/Delete & UI)     | Edit book (`src/books/edit.php`), Delete book    | `feature/edit-delete-book`,                      | Next Lab Schedule    |
+| Apues, Regie    | Backend & UI Developer (Edit/Delete & UI)     | Edit book (`src/books/edit.php`), Delete book    | `feature/edit-delete-book`,                      | Next Lab Schedule    |
 |         |                                               | (`src/books/delete.php`), CSS & JS confirmation  | `feature/ui-styling`                             |                      |
 |         |                                               | (`src/assets/css/style.css`, `script.js`)        |                                                  |                      |
 
